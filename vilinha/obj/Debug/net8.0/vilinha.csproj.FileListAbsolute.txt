@@ -1,0 +1,14 @@
+C:\Users\FIC\Desktop\vilinha\vilinha\bin\Debug\net8.0\vilinha.exe
+C:\Users\FIC\Desktop\vilinha\vilinha\bin\Debug\net8.0\vilinha.deps.json
+C:\Users\FIC\Desktop\vilinha\vilinha\bin\Debug\net8.0\vilinha.runtimeconfig.json
+C:\Users\FIC\Desktop\vilinha\vilinha\bin\Debug\net8.0\vilinha.dll
+C:\Users\FIC\Desktop\vilinha\vilinha\bin\Debug\net8.0\vilinha.pdb
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.AssemblyInfoInputs.cache
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.AssemblyInfo.cs
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.csproj.CoreCompileInputs.cache
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.dll
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\refint\vilinha.dll
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.pdb
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\vilinha.genruntimeconfig.cache
+C:\Users\FIC\Desktop\vilinha\vilinha\obj\Debug\net8.0\ref\vilinha.dll
